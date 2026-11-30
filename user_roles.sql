@@ -3,7 +3,7 @@
 CREATE USER IF NOT EXISTS 'Admin'@'localhost'
 IDENTIFIED BY 'Admin2026';
 
-CREATE ROLE IF NOT EXISTS 'AdminRole'@'localhost'
+CREATE ROLE IF NOT EXISTS 'AdminRole'@'localhost';
 
 GRANT ALL PRIVILEGES
 ON `supermarket`.*
@@ -17,7 +17,7 @@ SET DEFAULT ROLE 'Admin' TO 'Admin'@'localhost';
 CREATE USER IF NOT EXISTS 'Sales_Staff'@'localhost'
 IDENTIFIED BY 'Sales2026';
 
-CREATE ROLE IF NOT EXISTS 'SalesRole'@'localhost'
+CREATE ROLE IF NOT EXISTS 'SalesRole'@'localhost';
 
 
 GRANT SELECT ON'supermarket'.products
