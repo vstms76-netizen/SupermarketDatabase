@@ -31,6 +31,10 @@ GRANT SELECT, INSERT
 ON `supermarket`.`sales`
 TO 'SalesRole';
 
+GRANT SELECT, INSERT
+ON `supermarket`.`sales_items`
+TO 'SalesRole';
+
 GRANT SELECT
 ON `supermarket`.`locations`
 TO 'SalesRole';
@@ -56,7 +60,7 @@ ON `supermarket`.`product_categories`
 TO 'InvManagerRole';
 
 GRANT INSERT, SELECT, UPDATE
-ON `supermarket`.`supplier`
+ON `supermarket`.`suppliers`
 TO 'InvManagerRole';
 
 GRANT SELECT
