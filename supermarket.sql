@@ -2,8 +2,8 @@
 -- version 5.2.3
 -- https://www.phpmyadmin.net/
 --
--- Host: 127.0.0.1:3308
--- Generation Time: Dec 02, 2026 at 07:36 AM
+-- Host: 127.0.0.1
+-- Generation Time: Dec 02, 2026 at 08:23 AM
 -- Server version: 10.11.16-MariaDB
 -- PHP Version: 8.3.36
 
@@ -60,7 +60,7 @@ CREATE TABLE `employees` (
   `department_id` int(11) NOT NULL,
   `manager_id` int(11) NOT NULL,
   `job_title` varchar(255) NOT NULL,
-  `salary` decimal(10,2) NOT NULL
+  `salary` float NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
@@ -68,31 +68,36 @@ CREATE TABLE `employees` (
 --
 
 INSERT INTO `employees` (`employee_id`, `full_name`, `email`, `phone`, `hire_date`, `location_id`, `department_id`, `manager_id`, `job_title`, `salary`) VALUES
-(1, 'Maria Clara Santos', 'mc.santos@grocerystore.ph', '0917-555-0101', '2021-03-15', 1, 5, 0, 'Branch Manager', 55000.00),
-(2, 'Jose Rizalino Reyes', 'jr.reyes@grocerystore.ph', '0917-555-0102', '2021-04-01', 2, 5, 0, 'Branch Manager', 58000.00),
-(3, 'Andres Bonifacio Cruz', 'ab.cruz@grocerystore.ph', '0917-555-0103', '2021-05-10', 3, 5, 0, 'Branch Manager', 58000.00),
-(4, 'Gabriela Silang Mendoza', 'gs.mendoza@grocerystore.ph', '0917-555-0104', '2021-06-20', 4, 5, 0, 'Branch Manager', 52000.00),
-(5, 'Emilio Aguinaldo Bautista', 'ea.bautista@grocerystore.ph', '0917-555-0105', '2021-08-01', 5, 5, 0, 'Branch Manager', 52000.00),
-(6, 'Juan Carlos Dela Cruz', 'jc.delacruz@grocerystore.ph', '0918-555-0106', '2022-01-12', 1, 1, 1, 'Produce Specialist', 22000.00),
-(7, 'Ana Patricia Villanueva', 'ap.villanueva@grocerystore.ph', '0918-555-0107', '2022-03-18', 1, 2, 1, 'Dairy Stocker', 20500.00),
-(8, 'Miguel Angelo Ramos', 'ma.ramos@grocerystore.ph', '0918-555-0108', '2022-07-05', 1, 3, 1, 'Senior Butcher', 26000.00),
-(9, 'Sofia Isabel Garcia', 'si.garcia@grocerystore.ph', '0918-555-0109', '2023-02-14', 1, 6, 1, 'Hygiene & Wellness Clerk', 21000.00),
-(10, 'Rafael Antonio Torres', 'ra.torres@grocerystore.ph', '0919-555-0110', '2022-02-10', 2, 4, 2, 'Seafood Counter Associate', 23000.00),
-(11, 'Camille Joy Fernandez', 'cj.fernandez@grocerystore.ph', '0919-555-0111', '2022-05-22', 2, 1, 2, 'Produce Clerk', 21500.00),
-(12, 'Paolo Miguel Navarro', 'pm.navarro@grocerystore.ph', '0919-555-0112', '2022-09-30', 2, 3, 2, 'Meat Cutter', 25000.00),
-(13, 'Katrina Mae Aquino', 'km.aquino@grocerystore.ph', '0919-555-0113', '2023-04-11', 2, 5, 2, 'Inventory Coordinator', 28000.00),
-(14, 'Daniel Joseph Lim', 'dj.lim@grocerystore.ph', '0920-555-0114', '2022-04-04', 3, 2, 3, 'Dairy & Cold Storage Lead', 27500.00),
-(15, 'Bianca Marie Tan', 'bm.tan@grocerystore.ph', '0920-555-0115', '2022-06-15', 3, 6, 3, 'Personal Care Merchandiser', 22500.00),
-(16, 'Christian Paul Morales', 'cp.morales@grocerystore.ph', '0920-555-0116', '2022-11-01', 3, 4, 3, 'Fishmonger', 24000.00),
-(17, 'Angela Grace Castillo', 'ag.castillo@grocerystore.ph', '0920-555-0117', '2023-05-19', 3, 1, 3, 'Produce Associate', 21500.00),
-(18, 'Mark Anthony Mercado', 'ma.mercado@grocerystore.ph', '0921-555-0118', '2022-03-01', 4, 3, 4, 'Butcher Assistant', 21000.00),
-(19, 'Princess Diane Ocampo', 'pd.ocampo@grocerystore.ph', '0921-555-0119', '2022-08-14', 4, 5, 4, 'Perishables Supervisor', 29000.00),
-(20, 'Jericho Luis Pascual', 'jl.pascual@grocerystore.ph', '0921-555-0120', '2023-01-09', 4, 4, 4, 'Seafood Prep Clerk', 20000.00),
-(21, 'Kristine Joy Tolentino', 'kj.tolentino@grocerystore.ph', '0921-555-0121', '2023-06-25', 4, 2, 4, 'Dairy Associate', 19500.00),
-(22, 'Carlo Magno Velasco', 'cm.velasco@grocerystore.ph', '0922-555-0122', '2022-05-02', 5, 1, 5, 'Produce Quality Inspector', 23500.00),
-(23, 'Clarissa Anne Domingo', 'ca.domingo@grocerystore.ph', '0922-555-0123', '2022-10-17', 5, 6, 5, 'Cleaning & Hygiene Stocker', 19500.00),
-(24, 'Francis Xavier Salazar', 'fx.salazar@grocerystore.ph', '0922-555-0124', '2023-03-08', 5, 3, 5, 'Meat Counter Clerk', 21000.00),
-(25, 'Denise Nicole Santiago', 'dn.santiago@grocerystore.ph', '0922-555-0125', '2023-07-12', 5, 5, 5, 'Bakery & Perishables Clerk', 20000.00);
+(1, 'Maria Clara Santos', 'mc.santos@grocerystore.ph', '0917-555-0101', '2021-03-15', 1, 5, 0, 'Branch Manager', 55000),
+(2, 'Jose Rizalino Reyes', 'jr.reyes@grocerystore.ph', '0917-555-0102', '2021-04-01', 2, 5, 0, 'Branch Manager', 58000),
+(3, 'Andres Bonifacio Cruz', 'ab.cruz@grocerystore.ph', '0917-555-0103', '2021-05-10', 3, 5, 0, 'Branch Manager', 58000),
+(4, 'Gabriela Silang Mendoza', 'gs.mendoza@grocerystore.ph', '0917-555-0104', '2021-06-20', 4, 5, 0, 'Branch Manager', 52000),
+(5, 'Emilio Aguinaldo Bautista', 'ea.bautista@grocerystore.ph', '0917-555-0105', '2021-08-01', 5, 5, 0, 'Branch Manager', 52000),
+(6, 'Juan Carlos Dela Cruz', 'jc.delacruz@grocerystore.ph', '0918-555-0106', '2022-01-12', 1, 1, 1, 'Produce Specialist', 22000),
+(7, 'Ana Patricia Villanueva', 'ap.villanueva@grocerystore.ph', '0918-555-0107', '2022-03-18', 1, 2, 1, 'Dairy Stocker', 20500),
+(8, 'Miguel Angelo Ramos', 'ma.ramos@grocerystore.ph', '0918-555-0108', '2022-07-05', 1, 3, 1, 'Senior Butcher', 26000),
+(9, 'Sofia Isabel Garcia', 'si.garcia@grocerystore.ph', '0918-555-0109', '2023-02-14', 1, 6, 1, 'Hygiene & Wellness Clerk', 21000),
+(10, 'Rafael Antonio Torres', 'ra.torres@grocerystore.ph', '0919-555-0110', '2022-02-10', 2, 4, 2, 'Seafood Counter Associate', 23000),
+(11, 'Camille Joy Fernandez', 'cj.fernandez@grocerystore.ph', '0919-555-0111', '2022-05-22', 2, 1, 2, 'Produce Clerk', 21500),
+(12, 'Paolo Miguel Navarro', 'pm.navarro@grocerystore.ph', '0919-555-0112', '2022-09-30', 2, 3, 2, 'Meat Cutter', 25000),
+(13, 'Katrina Mae Aquino', 'km.aquino@grocerystore.ph', '0919-555-0113', '2023-04-11', 2, 5, 2, 'Inventory Coordinator', 28000),
+(14, 'Daniel Joseph Lim', 'dj.lim@grocerystore.ph', '0920-555-0114', '2022-04-04', 3, 2, 3, 'Dairy & Cold Storage Lead', 27500),
+(15, 'Bianca Marie Tan', 'bm.tan@grocerystore.ph', '0920-555-0115', '2022-06-15', 3, 6, 3, 'Personal Care Merchandiser', 22500),
+(16, 'Christian Paul Morales', 'cp.morales@grocerystore.ph', '0920-555-0116', '2022-11-01', 3, 4, 3, 'Fishmonger', 24000),
+(17, 'Angela Grace Castillo', 'ag.castillo@grocerystore.ph', '0920-555-0117', '2023-05-19', 3, 1, 3, 'Produce Associate', 21500),
+(18, 'Mark Anthony Mercado', 'ma.mercado@grocerystore.ph', '0921-555-0118', '2022-03-01', 4, 3, 4, 'Butcher Assistant', 21000),
+(19, 'Princess Diane Ocampo', 'pd.ocampo@grocerystore.ph', '0921-555-0119', '2022-08-14', 4, 5, 4, 'Perishables Supervisor', 29000),
+(20, 'Jericho Luis Pascual', 'jl.pascual@grocerystore.ph', '0921-555-0120', '2023-01-09', 4, 4, 4, 'Seafood Prep Clerk', 20000),
+(21, 'Kristine Joy Tolentino', 'kj.tolentino@grocerystore.ph', '0921-555-0121', '2023-06-25', 4, 2, 4, 'Dairy Associate', 19500),
+(22, 'Carlo Magno Velasco', 'cm.velasco@grocerystore.ph', '0922-555-0122', '2022-05-02', 5, 1, 5, 'Produce Quality Inspector', 23500),
+(23, 'Clarissa Anne Domingo', 'ca.domingo@grocerystore.ph', '0922-555-0123', '2022-10-17', 5, 6, 5, 'Cleaning & Hygiene Stocker', 19500),
+(24, 'Francis Xavier Salazar', 'fx.salazar@grocerystore.ph', '0922-555-0124', '2023-03-08', 5, 3, 5, 'Meat Counter Clerk', 21000),
+(25, 'Denise Nicole Santiago', 'dn.santiago@grocerystore.ph', '0922-555-0125', '2023-07-12', 5, 5, 5, 'Bakery & Perishables Clerk', 20000),
+(26, 'Jessie Clancy James', 'jc.james@grocerystore.ph', '0934-233-6769', '2024-02-10', 5, 6, 5, 'Produce Clerk', 20000),
+(27, 'Loriette Pauline Chance', 'lp.chance@grocerystore.ph', '0942-060-6921', '2024-12-13', 2, 6, 5, 'Cashier', 25000),
+(28, 'Zachary Taylor Ackerman', 'zt.ackerman@grocerystore.ph', '0967-303-1012', '2025-03-15', 3, 6, 5, 'Fishmonger', 22000),
+(29, 'Joseph Allafair Hummington', 'ja.hummington@grocerystore.ph', '0949-200-3381', '2025-04-01', 3, 6, 5, 'Branch Manager', 21000),
+(30, 'Brandon Salem Lopez', 'bs.lopez@grocerystore.ph', '0923-112-6784', '2025-06-20', 5, 6, 5, 'Cashier', 25000);
 
 -- --------------------------------------------------------
 
@@ -126,8 +131,8 @@ INSERT INTO `locations` (`location_id`, `address`, `city`) VALUES
 CREATE TABLE `products` (
   `product_id` int(100) NOT NULL,
   `product_name` char(255) NOT NULL,
-  `standard_price` decimal(10,2) NOT NULL,
-  `listing_price` decimal(10,2) NOT NULL,
+  `standard_price` float NOT NULL,
+  `listing_price` float NOT NULL,
   `category_id` int(100) NOT NULL,
   `supplier_id` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
@@ -137,56 +142,56 @@ CREATE TABLE `products` (
 --
 
 INSERT INTO `products` (`product_id`, `product_name`, `standard_price`, `listing_price`, `category_id`, `supplier_id`) VALUES
-(1, 'Fuji Apples (1kg)', 120.00, 180.00, 1, 1),
-(2, 'Cavendish Bananas (1kg)', 55.00, 85.00, 1, 1),
-(3, 'Seedless Red Grapes (500g)', 140.00, 220.00, 1, 1),
-(4, 'Sweet Carabao Mangoes (1kg)', 110.00, 165.00, 1, 1),
-(5, 'Russet Potatoes (2kg)', 110.00, 165.00, 2, 1),
-(6, 'Fresh Broccoli Crown', 75.00, 120.00, 2, 1),
-(7, 'Organic Baby Spinach (250g)', 95.00, 150.00, 2, 1),
-(8, 'Red Onions (1kg)', 90.00, 140.00, 2, 1),
-(9, 'Sharp Cheddar Block (250g)', 145.00, 210.00, 3, 2),
-(10, 'Shredded Mozzarella (300g)', 160.00, 245.00, 3, 2),
-(11, 'Cream Cheese Spread (225g)', 125.00, 185.00, 3, 2),
-(12, 'Parmesan Grated Cheese (100g)', 115.00, 175.00, 3, 2),
-(13, 'Whole Fresh Milk (1L)', 70.00, 105.00, 4, 2),
-(14, 'Unsweetened Almond Milk (1L)', 115.00, 175.00, 4, 2),
-(15, 'Low-Fat UHT Milk (1L)', 68.00, 99.00, 4, 2),
-(16, 'Chocolate Flavored Milk (1L)', 75.00, 115.00, 4, 2),
-(17, 'Boneless Skinless Chicken Breast (1kg)', 210.00, 290.00, 5, 3),
-(18, 'Whole Roasting Chicken (1.5kg)', 250.00, 340.00, 5, 3),
-(19, 'Chicken Drumsticks (1kg)', 165.00, 235.00, 5, 3),
-(20, 'Chicken Wings (1kg)', 180.00, 255.00, 5, 3),
-(21, 'Lean Ground Beef (500g)', 195.00, 275.00, 6, 3),
-(22, 'Ribeye Steak Cut (300g)', 420.00, 599.00, 6, 3),
-(23, 'Beef Sirloin Cubes (500g)', 230.00, 325.00, 6, 3),
-(24, 'Beef Short Ribs (1kg)', 380.00, 520.00, 6, 3),
-(25, 'Center-Cut Pork Chops (500g)', 160.00, 230.00, 7, 3),
-(26, 'Smoked Streaky Bacon (250g)', 135.00, 195.00, 7, 3),
-(27, 'Pork Belly Liempo Strips (1kg)', 290.00, 395.00, 7, 3),
-(28, 'Ground Pork Lean (500g)', 140.00, 198.00, 7, 3),
-(29, 'Atlantic Salmon Fillet (300g)', 360.00, 495.00, 8, 4),
-(30, 'Fresh Tilapia Fillets (500g)', 130.00, 190.00, 8, 4),
-(31, 'Deboned Bangus Milkfish (500g)', 155.00, 220.00, 8, 4),
-(32, 'Fresh Tuna Steak Slices (500g)', 210.00, 295.00, 8, 4),
-(33, 'Chunk Light Tuna in Water (185g)', 45.00, 68.00, 9, 4),
-(34, 'Smoked Salmon Slices (150g)', 240.00, 350.00, 9, 4),
-(35, 'Sardines in Tomato Sauce (155g)', 22.00, 32.00, 9, 4),
-(36, 'Frozen Mixed Vegetables (1kg)', 85.00, 130.00, 10, 5),
-(37, 'Pepperoni Stone-Baked Frozen Pizza', 190.00, 285.00, 10, 5),
-(38, 'Breaded Chicken Nuggets (500g)', 135.00, 195.00, 10, 5),
-(39, 'Whole Wheat Sandwich Loaf', 65.00, 95.00, 11, 6),
-(40, 'Artisan Sourdough Boule', 120.00, 185.00, 11, 6),
-(41, 'Classic Pandesal Pack (12 pcs)', 35.00, 55.00, 11, 6),
-(42, 'Large White Eggs (12 Pack)', 85.00, 120.00, 12, 6),
-(43, 'Free-Range Brown Eggs (12 Pack)', 135.00, 185.00, 12, 6),
-(44, 'Quail Eggs Tray (24 Pack)', 55.00, 85.00, 12, 6),
-(45, 'Fluoride Whitening Toothpaste (150g)', 75.00, 115.00, 13, 7),
-(46, 'Moisturizing Body Wash (500ml)', 150.00, 225.00, 13, 7),
-(47, '70% Isopropyl Alcohol Disinfectant (500ml)', 65.00, 98.00, 13, 7),
-(48, 'All-Purpose Citrus Surface Cleaner (750ml)', 105.00, 160.00, 14, 7),
-(49, 'Liquid Laundry Detergent (2L)', 260.00, 375.00, 14, 7),
-(50, 'Antibacterial Dishwashing Liquid (500ml)', 58.00, 89.00, 14, 7);
+(1, 'Fuji Apples (1kg)', 120, 180, 1, 1),
+(2, 'Cavendish Bananas (1kg)', 55, 85, 1, 1),
+(3, 'Seedless Red Grapes (500g)', 140, 220, 1, 1),
+(4, 'Sweet Carabao Mangoes (1kg)', 110, 165, 1, 1),
+(5, 'Russet Potatoes (2kg)', 110, 165, 2, 1),
+(6, 'Fresh Broccoli Crown', 75, 120, 2, 1),
+(7, 'Organic Baby Spinach (250g)', 95, 150, 2, 1),
+(8, 'Red Onions (1kg)', 90, 140, 2, 1),
+(9, 'Sharp Cheddar Block (250g)', 145, 210, 3, 2),
+(10, 'Shredded Mozzarella (300g)', 160, 245, 3, 2),
+(11, 'Cream Cheese Spread (225g)', 125, 185, 3, 2),
+(12, 'Parmesan Grated Cheese (100g)', 115, 175, 3, 2),
+(13, 'Whole Fresh Milk (1L)', 70, 105, 4, 2),
+(14, 'Unsweetened Almond Milk (1L)', 115, 175, 4, 2),
+(15, 'Low-Fat UHT Milk (1L)', 68, 99, 4, 2),
+(16, 'Chocolate Flavored Milk (1L)', 75, 115, 4, 2),
+(17, 'Boneless Skinless Chicken Breast (1kg)', 210, 290, 5, 3),
+(18, 'Whole Roasting Chicken (1.5kg)', 250, 340, 5, 3),
+(19, 'Chicken Drumsticks (1kg)', 165, 235, 5, 3),
+(20, 'Chicken Wings (1kg)', 180, 255, 5, 3),
+(21, 'Lean Ground Beef (500g)', 195, 275, 6, 3),
+(22, 'Ribeye Steak Cut (300g)', 420, 599, 6, 3),
+(23, 'Beef Sirloin Cubes (500g)', 230, 325, 6, 3),
+(24, 'Beef Short Ribs (1kg)', 380, 520, 6, 3),
+(25, 'Center-Cut Pork Chops (500g)', 160, 230, 7, 3),
+(26, 'Smoked Streaky Bacon (250g)', 135, 195, 7, 3),
+(27, 'Pork Belly Liempo Strips (1kg)', 290, 395, 7, 3),
+(28, 'Ground Pork Lean (500g)', 140, 198, 7, 3),
+(29, 'Atlantic Salmon Fillet (300g)', 360, 495, 8, 4),
+(30, 'Fresh Tilapia Fillets (500g)', 130, 190, 8, 4),
+(31, 'Deboned Bangus Milkfish (500g)', 155, 220, 8, 4),
+(32, 'Fresh Tuna Steak Slices (500g)', 210, 295, 8, 4),
+(33, 'Chunk Light Tuna in Water (185g)', 45, 68, 9, 4),
+(34, 'Smoked Salmon Slices (150g)', 240, 350, 9, 4),
+(35, 'Sardines in Tomato Sauce (155g)', 22, 32, 9, 4),
+(36, 'Frozen Mixed Vegetables (1kg)', 85, 130, 10, 5),
+(37, 'Pepperoni Stone-Baked Frozen Pizza', 190, 285, 10, 5),
+(38, 'Breaded Chicken Nuggets (500g)', 135, 195, 10, 5),
+(39, 'Whole Wheat Sandwich Loaf', 65, 95, 11, 6),
+(40, 'Artisan Sourdough Boule', 120, 185, 11, 6),
+(41, 'Classic Pandesal Pack (12 pcs)', 35, 55, 11, 6),
+(42, 'Large White Eggs (12 Pack)', 85, 120, 12, 6),
+(43, 'Free-Range Brown Eggs (12 Pack)', 135, 185, 12, 6),
+(44, 'Quail Eggs Tray (24 Pack)', 55, 85, 12, 6),
+(45, 'Fluoride Whitening Toothpaste (150g)', 75, 115, 13, 7),
+(46, 'Moisturizing Body Wash (500ml)', 150, 225, 13, 7),
+(47, '70% Isopropyl Alcohol Disinfectant (500ml)', 65, 98, 13, 7),
+(48, 'All-Purpose Citrus Surface Cleaner (750ml)', 105, 160, 14, 7),
+(49, 'Liquid Laundry Detergent (2L)', 260, 375, 14, 7),
+(50, 'Antibacterial Dishwashing Liquid (500ml)', 58, 89, 14, 7);
 
 -- --------------------------------------------------------
 
@@ -227,96 +232,54 @@ INSERT INTO `product_categories` (`category_id`, `category_name`, `department_id
 --
 
 CREATE TABLE `sales` (
-  `receipt_id` int(100) NOT NULL,
+  `transaction_id` int(100) NOT NULL,
   `employee_id` int(11) NOT NULL,
-  `date_time` datetime NOT NULL
+  `date_time` datetime NOT NULL,
+  `product_id` int(11) NOT NULL,
+  `unit_price` float NOT NULL,
+  `quantity` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
 -- Dumping data for table `sales`
 --
 
-INSERT INTO `sales` (`receipt_id`, `employee_id`, `date_time`) VALUES
-(1, 6, '2026-11-01 09:15:22'),
-(2, 7, '2026-11-02 10:42:10'),
-(3, 8, '2026-11-03 14:18:05'),
-(4, 9, '2026-11-04 16:30:45'),
-(5, 10, '2026-11-05 11:05:12'),
-(6, 11, '2026-11-06 15:50:33'),
-(7, 12, '2026-11-07 17:12:09'),
-(8, 13, '2026-11-08 11:20:14'),
-(9, 14, '2026-11-09 13:45:50'),
-(10, 15, '2026-11-10 16:10:02'),
-(11, 16, '2026-11-11 09:55:19'),
-(12, 17, '2026-11-12 14:33:41'),
-(13, 18, '2026-11-13 18:05:27'),
-(14, 19, '2026-11-14 12:14:55'),
-(15, 20, '2026-11-15 10:05:30'),
-(16, 21, '2026-11-16 12:40:18'),
-(17, 22, '2026-11-17 15:22:44'),
-(18, 23, '2026-11-18 17:48:11'),
-(19, 24, '2026-11-19 11:19:03'),
-(20, 25, '2026-11-20 16:02:51');
-
--- --------------------------------------------------------
-
---
--- Table structure for table `sales_items`
---
-
-CREATE TABLE `sales_items` (
-  `sales_items_id` int(11) NOT NULL,
-  `receipt_id` int(11) NOT NULL,
-  `product_id` int(11) NOT NULL,
-  `unit_price` decimal(10,2) NOT NULL,
-  `quantity` int(11) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
---
--- Dumping data for table `sales_items`
---
-
-INSERT INTO `sales_items` (`sales_items_id`, `receipt_id`, `product_id`, `unit_price`, `quantity`) VALUES
-(1, 1, 1, 180.00, 2),
-(2, 1, 13, 105.00, 1),
-(3, 1, 39, 95.00, 1),
-(4, 2, 2, 85.00, 3),
-(5, 3, 21, 275.00, 2),
-(6, 3, 8, 140.00, 1),
-(7, 4, 45, 115.00, 2),
-(8, 4, 47, 98.00, 1),
-(9, 4, 50, 89.00, 2),
-(10, 5, 29, 495.00, 1),
-(11, 6, 4, 165.00, 2),
-(12, 6, 16, 115.00, 3),
-(13, 6, 41, 55.00, 2),
-(14, 7, 27, 395.00, 1),
-(15, 7, 6, 120.00, 2),
-(16, 8, 42, 120.00, 2),
-(17, 9, 14, 175.00, 2),
-(18, 9, 3, 220.00, 1),
-(19, 9, 9, 210.00, 1),
-(20, 10, 46, 225.00, 1),
-(21, 11, 31, 220.00, 2),
-(22, 11, 5, 165.00, 1),
-(23, 11, 35, 32.00, 4),
-(24, 12, 7, 150.00, 2),
-(25, 12, 17, 290.00, 1),
-(26, 13, 25, 230.00, 2),
-(27, 14, 40, 185.00, 1),
-(28, 14, 11, 185.00, 1),
-(29, 14, 43, 185.00, 1),
-(30, 15, 30, 190.00, 2),
-(31, 16, 10, 245.00, 1),
-(32, 16, 37, 285.00, 1),
-(33, 16, 15, 99.00, 2),
-(34, 17, 22, 599.00, 1),
-(35, 17, 12, 175.00, 1),
-(36, 18, 49, 375.00, 1),
-(37, 19, 19, 235.00, 2),
-(38, 19, 36, 130.00, 1),
-(39, 19, 26, 195.00, 1),
-(40, 20, 38, 195.00, 2);
+INSERT INTO `sales` (`transaction_id`, `employee_id`, `date_time`, `product_id`, `unit_price`, `quantity`) VALUES
+(1, 6, '2026-11-01 09:15:22', 1, 180, 3),
+(2, 7, '2026-11-02 10:42:10', 13, 105, 4),
+(3, 8, '2026-11-03 14:18:05', 21, 275, 2),
+(4, 9, '2026-11-05 16:30:45', 45, 115, 5),
+(5, 1, '2026-11-08 11:05:12', 17, 290, 3),
+(6, 6, '2026-11-12 15:50:33', 4, 165, 2),
+(7, 8, '2026-11-18 17:12:09', 27, 395, 2),
+(8, 10, '2026-11-01 11:20:14', 29, 495, 2),
+(9, 11, '2026-11-02 13:45:50', 3, 220, 3),
+(10, 12, '2026-11-04 16:10:02', 22, 599, 2),
+(11, 13, '2026-11-07 09:55:19', 42, 120, 6),
+(12, 2, '2026-11-10 14:33:41', 9, 210, 3),
+(13, 10, '2026-11-15 18:05:27', 31, 220, 4),
+(14, 11, '2026-11-21 12:14:55', 7, 150, 3),
+(15, 14, '2026-11-01 10:05:30', 14, 175, 4),
+(16, 15, '2026-11-03 12:40:18', 46, 225, 2),
+(17, 16, '2026-11-06 15:22:44', 32, 295, 3),
+(18, 17, '2026-11-09 17:48:11', 2, 85, 5),
+(19, 3, '2026-11-13 11:19:03', 37, 285, 2),
+(20, 14, '2026-11-19 16:02:51', 10, 245, 3),
+(21, 15, '2026-11-24 19:15:39', 49, 375, 2),
+(22, 18, '2026-11-02 08:50:12', 25, 230, 3),
+(23, 19, '2026-11-04 11:35:29', 40, 185, 2),
+(24, 20, '2026-11-06 14:12:47', 30, 190, 4),
+(25, 21, '2026-11-11 16:40:05', 16, 115, 6),
+(26, 4, '2026-11-14 10:28:36', 18, 340, 2),
+(27, 18, '2026-11-20 15:55:14', 28, 198, 4),
+(28, 20, '2026-11-26 17:30:22', 33, 68, 8),
+(29, 22, '2026-11-01 09:40:15', 5, 165, 4),
+(30, 23, '2026-11-05 13:18:52', 47, 98, 5),
+(31, 24, '2026-11-08 15:44:09', 19, 235, 3),
+(32, 25, '2026-11-12 10:11:37', 41, 55, 10),
+(33, 5, '2026-11-16 14:52:20', 24, 520, 2),
+(34, 22, '2026-11-22 11:39:48', 8, 140, 3),
+(35, 23, '2026-11-28 16:25:01', 50, 89, 4);
 
 -- --------------------------------------------------------
 
@@ -441,16 +404,9 @@ ALTER TABLE `product_categories`
 -- Indexes for table `sales`
 --
 ALTER TABLE `sales`
-  ADD PRIMARY KEY (`receipt_id`),
-  ADD KEY `employee_id` (`employee_id`);
-
---
--- Indexes for table `sales_items`
---
-ALTER TABLE `sales_items`
-  ADD PRIMARY KEY (`sales_items_id`),
-  ADD KEY `receipt_id` (`receipt_id`),
-  ADD KEY `product_id` (`product_id`);
+  ADD PRIMARY KEY (`transaction_id`),
+  ADD KEY `employee_id` (`employee_id`,`product_id`),
+  ADD KEY `sales_ibfk_3` (`product_id`);
 
 --
 -- Indexes for table `shippers`
@@ -487,7 +443,7 @@ ALTER TABLE `departments`
 -- AUTO_INCREMENT for table `employees`
 --
 ALTER TABLE `employees`
-  MODIFY `employee_id` int(100) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=26;
+  MODIFY `employee_id` int(100) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=31;
 
 --
 -- AUTO_INCREMENT for table `locations`
@@ -511,13 +467,7 @@ ALTER TABLE `product_categories`
 -- AUTO_INCREMENT for table `sales`
 --
 ALTER TABLE `sales`
-  MODIFY `receipt_id` int(100) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=36;
-
---
--- AUTO_INCREMENT for table `sales_items`
---
-ALTER TABLE `sales_items`
-  MODIFY `sales_items_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=41;
+  MODIFY `transaction_id` int(100) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=36;
 
 --
 -- AUTO_INCREMENT for table `shippers`
@@ -565,14 +515,8 @@ ALTER TABLE `product_categories`
 -- Constraints for table `sales`
 --
 ALTER TABLE `sales`
-  ADD CONSTRAINT `sales_ibfk_1` FOREIGN KEY (`employee_id`) REFERENCES `employees` (`employee_id`) ON UPDATE CASCADE;
-
---
--- Constraints for table `sales_items`
---
-ALTER TABLE `sales_items`
-  ADD CONSTRAINT `sales_items_ibfk_1` FOREIGN KEY (`receipt_id`) REFERENCES `sales` (`receipt_id`),
-  ADD CONSTRAINT `sales_items_ibfk_2` FOREIGN KEY (`product_id`) REFERENCES `products` (`product_id`);
+  ADD CONSTRAINT `sales_ibfk_1` FOREIGN KEY (`employee_id`) REFERENCES `employees` (`employee_id`) ON UPDATE CASCADE,
+  ADD CONSTRAINT `sales_ibfk_3` FOREIGN KEY (`product_id`) REFERENCES `products` (`product_id`) ON UPDATE CASCADE;
 
 --
 -- Constraints for table `shipping`
