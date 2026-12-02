@@ -92,12 +92,12 @@ INSERT INTO `employees` (`employee_id`, `full_name`, `email`, `phone`, `hire_dat
 (22, 'Carlo Magno Velasco', 'cm.velasco@grocerystore.ph', '0922-555-0122', '2022-05-02', 5, 1, 5, 'Produce Quality Inspector', 23500.00),
 (23, 'Clarissa Anne Domingo', 'ca.domingo@grocerystore.ph', '0922-555-0123', '2022-10-17', 5, 6, 5, 'Cleaning & Hygiene Stocker', 19500.00),
 (24, 'Francis Xavier Salazar', 'fx.salazar@grocerystore.ph', '0922-555-0124', '2023-03-08', 5, 3, 5, 'Meat Counter Clerk', 21000.00),
-(25, 'Denise Nicole Santiago', 'dn.santiago@grocerystore.ph', '0922-555-0125', '2023-07-12', 5, 5, 5, 'Bakery & Perishables Clerk', 20000.00);
-(26, 'Jessie Clancy James', 'jc.james@grocerystore.ph', '0934-233-6769', '2024-02-10', 5, 6, 5, 'Produce Clerk', 20000),
-(27, 'Loriette Pauline Chance', 'lp.chance@grocerystore.ph', '0942-060-6921', '2024-12-13', 2, 6, 5, 'Cashier', 25000),
-(28, 'Zachary Taylor Ackerman', 'zt.ackerman@grocerystore.ph', '0967-303-1012', '2025-03-15', 3, 6, 5, 'Fishmonger', 22000),
-(29, 'Joseph Allafair Hummington', 'ja.hummington@grocerystore.ph', '0949-200-3381', '2025-04-01', 3, 6, 5, 'Branch Manager', 21000),
-(30, 'Brandon Salem Lopez', 'bs.lopez@grocerystore.ph', '0923-112-6784', '2025-06-20', 5, 6, 5, 'Cashier', 25000);
+(25, 'Denise Nicole Santiago', 'dn.santiago@grocerystore.ph', '0922-555-0125', '2023-07-12', 5, 5, 5, 'Bakery & Perishables Clerk', 20000.00),
+(26, 'Jessie Clancy James', 'jc.james@grocerystore.ph', '0934-233-6769', '2024-02-10', 5, 6, 5, 'Produce Clerk', 20000.00),
+(27, 'Loriette Pauline Chance', 'lp.chance@grocerystore.ph', '0942-060-6921', '2024-12-13', 2, 6, 5, 'Cashier', 25000.00),
+(28, 'Zachary Taylor Ackerman', 'zt.ackerman@grocerystore.ph', '0967-303-1012', '2025-03-15', 3, 6, 5, 'Fishmonger', 22000.00),
+(29, 'Joseph Allafair Hummington', 'ja.hummington@grocerystore.ph', '0949-200-3381', '2025-04-01', 3, 6, 5, 'Branch Manager', 21000.00),
+(30, 'Brandon Salem Lopez', 'bs.lopez@grocerystore.ph', '0923-112-6784', '2025-06-20', 5, 6, 5, 'Cashier', 25000.00);
 
 -- --------------------------------------------------------
 
